@@ -65,6 +65,7 @@ export const SOURCES = {
   fw:    ["FAO", "Remote sensing for water productivity: Gezira", "n.d.", "https://www.fao.org/in-action/remote-sensing-for-water-productivity/country-activities/sudan/2/en"],
   dne:   ["Daily News Egypt", "Nile dam dispute: 3 nations, no deal after 14 years", "2026", "https://africa.dailynewsegypt.com/nile-dam-dispute-explained/"],
   jp:    ["Jerusalem Post", "New Ethiopian dams reignite Nile dispute as Egypt, Ethiopia vie for regional influence", "2026", "https://www.jpost.com/international/article-906102"],
+  aws:   ["Mapzen and AWS Open Data", "Terrain Tiles, global elevation from SRTM, GMTED2010 and ETOPO1", "2017", "https://registry.opendata.aws/terrain-tiles/"],
   ne:    ["Natural Earth", "Country, state, river and lake outlines, public domain", "2026", "https://www.naturalearthdata.com/"],
 };
 export const KINDS = { confirmed: "Confirmed announcement", official: "Official position", reported: "Independent reporting", expert: "Expert analysis", alleged: "Allegation by a party", unverified: "Unverified" };
@@ -153,6 +154,7 @@ export const ASSUME = [
   ["Failure zones", "Shares of each region's people inside a hypothetical flood zone. No published count was found.", "Author, wide range"],
   ["Relief cost", "$142 per person per year.", "2027 plan cost divided by people targeted"],
   ["Animal values", "Cattle $450, sheep $70, goats $45, camels $800.", "Author"],
+  ["3D terrain", "Measured elevation, drawn about 40 times too high so that relief is visible. Clouds, green land and floodwater follow the simulated month and are symbols, not positions.", "AWS Terrain Tiles, zoom 6"],
   ["Regional shares", "Population, crops and herds by state are approximations scaled to national totals.", "Author, partly CGIAR tables"],
 ];
 export const LIMITS = [
