@@ -1,0 +1,672 @@
+{
+  "version": 2,
+  "sources": [
+    {
+      "id": "lg-spec",
+      "title": "LG · WM6998H*A specification sheet",
+      "url": "https://www.lg.com/us/support/products/documents/WM6998H_A_spec_sheet.pdf",
+      "location": "Dimensions, motor, spin and electrical rows, read as search excerpts",
+      "accessed": "2026-12-28",
+      "recheckBy": "2027-06-28",
+      "sha256": "ad5eaeca28f016b5fdac5ef243ef8d0a4d2e973ef947689f7c8ab34785852ba6"
+    },
+    {
+      "id": "lg-product",
+      "title": "LG · WM6998HBA product page",
+      "url": "https://www.lg.com/us/washers-dryers/lg-wm6998hba",
+      "location": "Wash and dry time footnote, read as a search excerpt",
+      "accessed": "2026-12-28",
+      "recheckBy": "2027-06-28",
+      "sha256": "06dc491ba213e638d4c83c6d98c60ad0f2af6cb1accf8862754da96298896555"
+    },
+    {
+      "id": "lg-manual",
+      "title": "LG · WM6998H*A owner's manual",
+      "url": "https://static.pcrichard.com/docs/WM6998HBA_Owners-Manual_01.pdf",
+      "location": "Installation clearance and lint filter care, read as search excerpts",
+      "accessed": "2026-12-28",
+      "recheckBy": "2027-06-28",
+      "sha256": "a908e26da27d71d83a46ddaee3a20f5f7e431263ebdd81c1309a37328be05245"
+    },
+    {
+      "id": "energystar",
+      "title": "ENERGY STAR · LG WM6998H*A dryer listing",
+      "url": "https://www.energystar.gov/productfinder/product/certified-clothes-dryers/details/2683756",
+      "location": "CEF and annual energy rows, read as search excerpts",
+      "accessed": "2026-12-28",
+      "recheckBy": "2027-06-28",
+      "sha256": "4ad5ff9b7e85162661adc4dc135a3799a99907cb50d29fb6357393b6c5edaee4"
+    },
+    {
+      "id": "wiki-dryer",
+      "title": "Wikipedia · Clothes dryer",
+      "url": "https://en.wikipedia.org/wiki/Clothes_dryer",
+      "location": "Section “Heat pump dryers”",
+      "accessed": "2026-12-28",
+      "recheckBy": "2027-06-28",
+      "sha256": "afa81825371d36ce98a329a86a0698f83b68ed4e37ecaf8089e7fbcd3dc1959f"
+    },
+    {
+      "id": "wiki-washer",
+      "title": "Wikipedia · Washing machine",
+      "url": "https://en.wikipedia.org/wiki/Washing_machine",
+      "location": "Front-loading section, first paragraph",
+      "accessed": "2026-12-28",
+      "recheckBy": "2027-06-28",
+      "sha256": "4b72788d7b8b26d91745a23a1a26ea64f94f6752ae63e643d5251993be6551d9"
+    },
+    {
+      "id": "wiki-latent",
+      "title": "Wikipedia · Latent heat",
+      "url": "https://en.wikipedia.org/wiki/Latent_heat",
+      "location": "Specific latent heat of water, empirical fit",
+      "accessed": "2026-12-28",
+      "recheckBy": "2027-06-28",
+      "sha256": "c7572da16059b17940b7e5ba349772e5808a21567848bf0fbf16646d04a23365"
+    }
+  ],
+  "limits": [
+    "The model is a teaching estimate tuned to one published efficiency rating. It does not predict your cycle time or bill.",
+    "The spin curve, average power and effect of compressor speed are assumptions, not LG data. Real drying slows near the end of a cycle, which this model leaves out.",
+    "LG and ENERGY STAR facts were read as search excerpts because those sites could not be opened while making this lesson. Check the originals before relying on them.",
+    "Washing energy, water heating and standby power are not included.",
+    "Each fabric bundle stands for one pound of dry laundry. Drum and fan speeds are slowed for viewing."
+  ],
+  "claims": [
+    {
+      "id": "direct-drive",
+      "steps": [
+        0,
+        2
+      ],
+      "kind": "sourced",
+      "text": "The machine uses an inverter direct drive motor.",
+      "basis": "LG lists the motor type and warranties the motor for ten years. The drawing puts it behind the drum.",
+      "sources": [
+        "lg-spec"
+      ],
+      "passages": {
+        "lg-spec": "Motor Type | Inverter Direct Drive Motor"
+      }
+    },
+    {
+      "id": "ventless",
+      "steps": [
+        0,
+        3,
+        5
+      ],
+      "kind": "sourced",
+      "text": "A heat pump dryer reuses its air instead of sending it out a duct.",
+      "basis": "The cold side takes water out of the air and the hot side warms it again.",
+      "sources": [
+        "wiki-dryer",
+        "lg-product"
+      ],
+      "passages": {
+        "wiki-dryer": "the cold side condenses the water vapor into either a drain pipe or a collection tank and the hot side reheats the air afterward for re-use",
+        "lg-product": "ventless"
+      }
+    },
+    {
+      "id": "one-drum",
+      "steps": [
+        0
+      ],
+      "kind": "sourced",
+      "text": "One machine washes and dries the same load.",
+      "basis": "LG states a combined wash and dry cycle for a single load.",
+      "sources": [
+        "lg-product"
+      ],
+      "passages": {
+        "lg-product": "capable of washing and drying a load in under two hours"
+      }
+    },
+    {
+      "id": "tumble",
+      "steps": [
+        1
+      ],
+      "kind": "sourced",
+      "text": "Paddles on the drum wall lift the laundry and drop it.",
+      "basis": "This describes front-loading washers in general. The outer drum in the source is the tub in this lesson.",
+      "sources": [
+        "wiki-washer"
+      ],
+      "passages": {
+        "wiki-washer": "The clothes are lifted by paddles on the inside wall of the drum and then dropped."
+      }
+    },
+    {
+      "id": "tub-drain",
+      "steps": [
+        1
+      ],
+      "kind": "illustrative",
+      "text": "Water enters the tub, passes through the drum holes and leaves through a pump.",
+      "basis": "This is the usual front-loader arrangement. The water level, pump position and hose route were chosen to be visible."
+    },
+    {
+      "id": "spin-physics",
+      "steps": [
+        2
+      ],
+      "kind": "illustrative",
+      "text": "Spinning presses laundry to the wall and drives water out through the holes.",
+      "basis": "The animation turns far slower than 1300 RPM so the motion stays visible."
+    },
+    {
+      "id": "max-spin",
+      "steps": [
+        2
+      ],
+      "kind": "sourced",
+      "text": "The top spin speed is 1300 RPM.",
+      "basis": "The slider stops at the published maximum.",
+      "sources": [
+        "lg-spec"
+      ],
+      "passages": {
+        "lg-spec": "Max. Spin Speed 1300 RPM"
+      }
+    },
+    {
+      "id": "spin-water",
+      "steps": [
+        2
+      ],
+      "kind": "simulated",
+      "when": "preset",
+      "variant": "spin",
+      "text": "At 1300 RPM the model leaves 4.8 lb of water in a 10 lb load.",
+      "basis": "Retained water is 42% plus 45 divided by the g-force, as a share of dry weight. That fit gives 52% at 1200 RPM and 49% at 1400 RPM, close to averages of 52% and 50% that a retailer reports. The count excludes the 2.5% left in a dry load. Drum radius is assumed to be 0.28 m.",
+      "checks": [
+        {
+          "field": "spinRpm",
+          "eq": 1300
+        },
+        {
+          "field": "loadLb",
+          "eq": 10
+        },
+        {
+          "field": "waterLb",
+          "eq": 4.8
+        }
+      ]
+    },
+    {
+      "id": "slow-spin",
+      "steps": [
+        2
+      ],
+      "kind": "simulated",
+      "when": "success",
+      "text": "At 800 RPM a 10 lb load keeps 6.2 lb of water instead of 4.8 lb, and drying takes 119 minutes instead of 92.",
+      "basis": "800 RPM gives 200 g and 64.5% retained water. Compressor speed stays at 70%, so time grows in proportion to the water.",
+      "checks": [
+        {
+          "field": "spinRpm",
+          "eq": 800
+        },
+        {
+          "field": "loadLb",
+          "eq": 10
+        },
+        {
+          "field": "compressorPct",
+          "eq": 70
+        },
+        {
+          "field": "waterLb",
+          "eq": 6.2
+        },
+        {
+          "field": "dryMin",
+          "eq": 119
+        }
+      ]
+    },
+    {
+      "id": "coils",
+      "steps": [
+        3,
+        4
+      ],
+      "kind": "sourced",
+      "text": "Water condenses on the cold coil and drains. The hot coil reheats the air.",
+      "basis": "The source describes the two sides of the heat pump. The evaporator is the cold side and the condenser is the hot side.",
+      "sources": [
+        "wiki-dryer"
+      ],
+      "passages": {
+        "wiki-dryer": "The hot, humid air from the tumbler is passed through a heat pump where the cold side condenses the water vapor"
+      }
+    },
+    {
+      "id": "lint",
+      "steps": [
+        3
+      ],
+      "kind": "sourced",
+      "text": "A lint filter is reached from the top of the machine.",
+      "basis": "LG asks for clearance above the machine to reach it. Its exact position in the air path is inferred.",
+      "sources": [
+        "lg-manual"
+      ],
+      "passages": {
+        "lg-manual": "In order to use the lint filter on the top of the product, allow for space above the product."
+      }
+    },
+    {
+      "id": "cycle",
+      "steps": [
+        4
+      ],
+      "kind": "illustrative",
+      "text": "Refrigerant is compressed and hot, gives up heat, expands through a valve, turns cold and absorbs heat.",
+      "basis": "This is the standard vapor-compression cycle. LG does not publish the pipe routing or the type of expansion device used here."
+    },
+    {
+      "id": "energy",
+      "steps": [
+        5
+      ],
+      "kind": "simulated",
+      "when": "preset",
+      "variant": "dry",
+      "text": "For a 10 lb load the model evaporates its water with 1.45 kWh of heat and 1.39 kWh of electricity, drawing about 900 W.",
+      "basis": "Electricity per kg of water comes from CEF 6.3 lb/kWh on an 8.45 lb test load dried from 57.5% to 2.5% moisture. Those test-load values were not confirmed online, but 380 kWh a year times 6.3 divided by 283 cycles gives 8.46 lb. Average power is an assumption that puts drying at 92 minutes, consistent with LG’s claim of under two hours for wash and dry with 10 lb.",
+      "checks": [
+        {
+          "field": "loadLb",
+          "eq": 10
+        },
+        {
+          "field": "evapKWh",
+          "eq": 1.45
+        },
+        {
+          "field": "dryKWh",
+          "eq": 1.39
+        },
+        {
+          "field": "dryWatts",
+          "eq": 900
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "steps": [
+        5
+      ],
+      "kind": "sourced",
+      "text": "ENERGY STAR lists a combined energy factor of 6.3 for the dryer.",
+      "basis": "The factor is pounds of laundry dried per kWh. The model is calibrated to it.",
+      "sources": [
+        "energystar"
+      ],
+      "passages": {
+        "energystar": "Combined Energy Factor (CEF): 6.3"
+      }
+    },
+    {
+      "id": "latent",
+      "steps": [
+        5
+      ],
+      "kind": "derived",
+      "text": "Evaporating 1 kg of water at 40 °C takes about 0.67 kWh of heat.",
+      "basis": "The cited fit gives 2500.8 − 2.36 × 40 + 0.0016 × 40² − 0.00006 × 40³ = 2405 J per gram, or 0.668 kWh per kg.",
+      "sources": [
+        "wiki-latent"
+      ],
+      "passages": {
+        "wiki-latent": "2500.8 - 2.36 T + 0.0016 T^2 - 0.00006 T^3"
+      }
+    },
+    {
+      "id": "outlet",
+      "steps": [
+        5
+      ],
+      "kind": "sourced",
+      "text": "The machine runs on 120V and is rated at 12 Amps.",
+      "basis": "120 V times 12 A is 1440 W, above the model’s 900 W average.",
+      "sources": [
+        "lg-spec"
+      ],
+      "passages": {
+        "lg-spec": "120V, 60 hz, 12 Amps"
+      }
+    },
+    {
+      "id": "tradeoff",
+      "steps": [
+        6
+      ],
+      "kind": "estimated",
+      "text": "A faster compressor shortens drying and uses more energy. A faster spin reduces both.",
+      "basis": "The model raises energy per kg of water by 5% for each 10 points of compressor speed. That slope is an assumption about heat pumps in general, not LG data."
+    },
+    {
+      "id": "solve",
+      "steps": [
+        6
+      ],
+      "kind": "simulated",
+      "when": "success",
+      "text": "At least 12 lb dries in 120 minutes, which is two hours, or less on no more than 1.7 kWh.",
+      "basis": "Only spins of 1200 RPM or more work, with the compressor between 65% and 75%.",
+      "checks": [
+        {
+          "field": "loadLb",
+          "min": 12
+        },
+        {
+          "field": "dryMin",
+          "max": 120
+        },
+        {
+          "field": "dryKWh",
+          "max": 1.7
+        }
+      ]
+    },
+    {
+      "id": "drawing",
+      "steps": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "kind": "illustrative",
+      "text": "The cabinet follows published dimensions. The internal layout is a reconstruction.",
+      "basis": "LG publishes no internal drawing that could be opened here. Coil, compressor, fan, duct, pump and suspension positions are inferred. Colors mark temperature and water, not real parts."
+    }
+  ],
+  "coverage": [
+    {
+      "title": [
+        "one-drum"
+      ],
+      "narration": [
+        "one-drum",
+        "direct-drive",
+        "ventless",
+        "drawing"
+      ],
+      "callout.0": [
+        "ventless",
+        "drawing"
+      ],
+      "callout.1": [
+        "one-drum"
+      ]
+    },
+    {
+      "title": [
+        "tumble"
+      ],
+      "narration": [
+        "tub-drain",
+        "tumble"
+      ],
+      "callout.0": [
+        "tub-drain"
+      ],
+      "callout.1": [
+        "tub-drain",
+        "drawing"
+      ]
+    },
+    {
+      "title": [
+        "spin-water"
+      ],
+      "narration": [
+        "spin-physics",
+        "max-spin",
+        "spin-water"
+      ],
+      "callout.0": [
+        "spin-physics"
+      ],
+      "callout.1": [
+        "direct-drive"
+      ],
+      "prompt": [
+        "slow-spin"
+      ],
+      "success": [
+        "slow-spin"
+      ]
+    },
+    {
+      "title": [
+        "ventless"
+      ],
+      "narration": [
+        "coils",
+        "lint",
+        "ventless"
+      ],
+      "callout.0": [
+        "coils"
+      ],
+      "callout.1": [
+        "coils"
+      ]
+    },
+    {
+      "title": [
+        "cycle"
+      ],
+      "narration": [
+        "cycle",
+        "coils"
+      ],
+      "callout.0": [
+        "cycle"
+      ],
+      "callout.1": [
+        "cycle",
+        "drawing"
+      ]
+    },
+    {
+      "title": [
+        "energy"
+      ],
+      "narration": [
+        "energy",
+        "latent",
+        "ventless",
+        "outlet",
+        "rating"
+      ],
+      "callout.0": [
+        "energy"
+      ]
+    },
+    {
+      "title": [
+        "tradeoff"
+      ],
+      "narration": [
+        "tradeoff",
+        "solve"
+      ],
+      "callout.0": [
+        "tradeoff"
+      ],
+      "prompt": [
+        "solve"
+      ],
+      "success": [
+        "solve",
+        "tradeoff"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "spin-full",
+      "claim": "spin-water",
+      "step": 2,
+      "variant": "spin",
+      "params": {
+        "loadLb": 10,
+        "spinRpm": 1300,
+        "compressorPct": 70
+      },
+      "basis": "(136.14 rad/s)² × 0.28 m ÷ 9.81 = 529 g. 0.42 + 45/529 = 0.505. 10 lb × (0.505 − 0.025) = 4.8 lb.",
+      "checks": [
+        {
+          "field": "waterLb",
+          "eq": 4.8
+        },
+        {
+          "field": "gForce",
+          "eq": 529
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "spin-800",
+      "claim": "slow-spin",
+      "step": 2,
+      "variant": "spin",
+      "params": {
+        "loadLb": 10,
+        "spinRpm": 800,
+        "compressorPct": 70
+      },
+      "basis": "(83.78 rad/s)² × 0.28 ÷ 9.81 = 200 g. 0.42 + 45/200 = 0.645. 10 × 0.62 = 6.2 lb = 2.81 kg. × 0.636 kWh/kg = 1.79 kWh ÷ 0.900 kW = 119 min.",
+      "checks": [
+        {
+          "field": "waterLb",
+          "eq": 6.2
+        },
+        {
+          "field": "dryMin",
+          "eq": 119
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "id": "spin-850",
+      "claim": "slow-spin",
+      "step": 2,
+      "variant": "spin",
+      "params": {
+        "loadLb": 10,
+        "spinRpm": 850,
+        "compressorPct": 70
+      },
+      "basis": "(89.01 rad/s)² × 0.28 ÷ 9.81 = 226 g. 0.42 + 45/226 = 0.619. 10 × 0.594 = 5.9 lb, which is a different speed from the one asked for.",
+      "checks": [
+        {
+          "field": "waterLb",
+          "eq": 5.9
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "energy-ten",
+      "claim": "energy",
+      "step": 5,
+      "variant": "dry",
+      "params": {
+        "loadLb": 10,
+        "spinRpm": 1300,
+        "compressorPct": 70
+      },
+      "basis": "4.80 lb = 2.178 kg of water. × 0.668 kWh/kg = 1.45 kWh of heat. × 0.636 kWh/kg = 1.39 kWh of electricity.",
+      "checks": [
+        {
+          "field": "evapKWh",
+          "eq": 1.45
+        },
+        {
+          "field": "dryKWh",
+          "eq": 1.39
+        },
+        {
+          "field": "dryWatts",
+          "eq": 900
+        }
+      ]
+    },
+    {
+      "id": "solve-pass",
+      "claim": "solve",
+      "step": 6,
+      "variant": "dry",
+      "params": {
+        "loadLb": 12,
+        "spinRpm": 1300,
+        "compressorPct": 70
+      },
+      "basis": "12 lb × 0.480 = 5.76 lb = 2.613 kg. × 0.636 = 1.66 kWh. ÷ 0.900 kW = 111 min.",
+      "checks": [
+        {
+          "field": "dryKWh",
+          "eq": 1.66
+        },
+        {
+          "field": "dryMin",
+          "eq": 111
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "id": "solve-fast",
+      "claim": "solve",
+      "step": 6,
+      "variant": "dry",
+      "params": {
+        "loadLb": 12,
+        "spinRpm": 1300,
+        "compressorPct": 80
+      },
+      "basis": "2.613 kg × 0.636 × 1.05 = 1.75 kWh, over the 1.7 kWh limit.",
+      "checks": [
+        {
+          "field": "dryKWh",
+          "eq": 1.75
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "solve-slow",
+      "claim": "solve",
+      "step": 6,
+      "variant": "dry",
+      "params": {
+        "loadLb": 12,
+        "spinRpm": 1300,
+        "compressorPct": 60
+      },
+      "basis": "2.613 kg × 0.636 × 0.95 = 1.58 kWh. ÷ 0.772 kW = 123 min, over the two hour limit.",
+      "checks": [
+        {
+          "field": "dryMin",
+          "eq": 123
+        }
+      ],
+      "accepted": false
+    }
+  ]
+}
